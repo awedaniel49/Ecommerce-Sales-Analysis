@@ -30,6 +30,12 @@ Country
 
 ---
 
+## Dashboard preview
+
+![Dashboard preview](https://github.com/awedaniel06/Ecommerce-Sales-Analysis/blob/main/Ecommerce%20Dashboard.png)
+
+-----
+
 ## 🎯 Business Objective
 
 Ecommerce platforms generate large volumes of transactional data daily, but without proper cleaning and structuring, meaningful insights remain hidden.
